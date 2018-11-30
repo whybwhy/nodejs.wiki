@@ -11,3 +11,8 @@ Forever node.js
     $forever stop 0
     $forever stopall
     $forever start -a -l jinx.log jinx.js // 절대경로 권장, -a append -l 로그파일위치 지정
+
+
+[this](https://www.zerocho.com/category/JavaScript/post/5b0645cc7e3e36001bf676eb)
+[javascript debugging](https://subicura.com/2018/02/14/javascript-debugging.html)
+[오픈소스의 네이밍 특징들](https://brunch.co.kr/@goodvc78/12?fbclid=IwAR1LU_hOCTzni-OfCsXnMgU1Sn8l_QOM_Pb4cp7A-kY3ctUrh1kwsHhUvRA)
